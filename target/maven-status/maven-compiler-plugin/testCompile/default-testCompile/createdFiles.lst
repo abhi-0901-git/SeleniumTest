@@ -1,0 +1,8 @@
+test_ORM\LoginTest.class
+pim_tests\ScreenshotUtil.class
+pim_tests\ConfigurationTest.class
+pim_tests\EmployeeListTest.class
+test_ORM\EmployeeManagementTest.class
+pim_tests\AddEmployeeTest.class
+test_ORM\ForgotPasswordTest.class
+pim_tests\ReportsTest.class

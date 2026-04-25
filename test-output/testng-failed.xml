@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [OrangeHRM Test Suite]" verbose="0">
+  <test thread-count="5" name="Login Tests(failed)" verbose="0">
+    <classes>
+      <class name="test_ORM.LoginTest">
+        <methods>
+          <include name="testEmptyFields"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- test_ORM.LoginTest -->
+    </classes>
+  </test> <!-- Login Tests(failed) -->
+  <test thread-count="5" name="PIM Tests(failed)" verbose="0">
+    <classes>
+      <class name="pim_tests.ConfigurationTest">
+        <methods>
+          <include name="testTerminationReasonsConfiguration"/>
+          <include name="testOptionalFieldsConfiguration"/>
+          <include name="testDataImportConfiguration"/>
+          <include name="testCustomFieldsConfiguration"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testReportingMethodsConfiguration"/>
+        </methods>
+      </class> <!-- pim_tests.ConfigurationTest -->
+      <class name="pim_tests.EmployeeListTest">
+        <methods>
+          <include name="testDeleteEmployee"/>
+          <include name="testSearchEmployeeById"/>
+          <include name="tearDown"/>
+          <include name="testViewEmployeeList"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- pim_tests.EmployeeListTest -->
+      <class name="pim_tests.AddEmployeeTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testAddEmployeeValidation"/>
+          <include name="testAddEmployeeWithLoginDetails"/>
+        </methods>
+      </class> <!-- pim_tests.AddEmployeeTest -->
+      <class name="pim_tests.ReportsTest">
+        <methods>
+          <include name="testDeleteReport"/>
+          <include name="testRunReport"/>
+          <include name="testViewReports"/>
+          <include name="testEditReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testAddReport"/>
+        </methods>
+      </class> <!-- pim_tests.ReportsTest -->
+    </classes>
+  </test> <!-- PIM Tests(failed) -->
+  <test thread-count="5" name="Forgot Password Tests(failed)" verbose="0">
+    <classes>
+      <class name="test_ORM.ForgotPasswordTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testForgotPassword"/>
+        </methods>
+      </class> <!-- test_ORM.ForgotPasswordTest -->
+    </classes>
+  </test> <!-- Forgot Password Tests(failed) -->
+</suite> <!-- Failed suite [OrangeHRM Test Suite] -->

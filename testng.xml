@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="OrangeHRM Test Suite" verbose="1">
+    <test name="Login Tests">
+        <classes>
+            <class name="test_ORM.LoginTest"/>
+        </classes>
+    </test>
+    <test name="PIM Tests">
+        <classes>
+            <class name="pim_tests.AddEmployeeTest"/>
+            <class name="pim_tests.EmployeeListTest"/>
+            <class name="pim_tests.ConfigurationTest"/>
+            <class name="pim_tests.ReportsTest"/>
+        </classes>
+    </test>
+    <test name="Forgot Password Tests">
+        <classes>
+            <class name="test_ORM.ForgotPasswordTest"/>
+        </classes>
+    </test>
+</suite>
